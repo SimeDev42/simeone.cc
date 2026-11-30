@@ -1,0 +1,5 @@
+# https://simeone.cc/robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://simeone.cc/sitemap.xml
